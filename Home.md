@@ -14,3 +14,9 @@ https://github.com/wistityhq/strapi
 # continuous-deployment
 
 https://blog.risingstack.com/continuous-deployment-of-node-js-applications/
+
+# cli
+
+- [vorpal](https://github.com/dthree/vorpal)
+- [commander](https://github.com/tj/commander)
+- [minimist](https://www.npmjs.com/package/minimist)
