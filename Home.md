@@ -20,3 +20,7 @@ https://blog.risingstack.com/continuous-deployment-of-node-js-applications/
 - [vorpal](https://github.com/dthree/vorpal)
 - [commander](https://github.com/tj/commander)
 - [minimist](https://www.npmjs.com/package/minimist)
+
+# Private npm repository server
+
+- https://github.com/rlidwka/sinopia
