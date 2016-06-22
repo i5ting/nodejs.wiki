@@ -24,3 +24,8 @@ https://blog.risingstack.com/continuous-deployment-of-node-js-applications/
 # Private npm repository server
 
 - https://github.com/rlidwka/sinopia
+
+
+# Promise
+
+- https://github.com/bevacqua/promisees
